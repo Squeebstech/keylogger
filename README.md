@@ -90,8 +90,8 @@ print(f"Done! Saved {len(devices)} devices to usb_history.txt")
 
 ## Difference between audit and log
 
--audit reports information regarding hardware/usb inputs
--log reports information regarding keyboard/typed inputs
+- audit reports information regarding hardware/usb inputs
+- log reports information regarding keyboard/typed inputs
 
 ## Keylogger
 
