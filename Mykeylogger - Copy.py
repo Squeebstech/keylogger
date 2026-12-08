@@ -16,8 +16,8 @@ import winreg
 class Logger:
 #credituals to access email and password for sending email
 #also sent interval for how often to send email
-    EMAIL_ADDRESS = "billbagons139@gmail.com"
-    EMAIL_PASSWORD = "vztgviltynuremir"
+    EMAIL_ADDRESS = "youremail@gmail.com"
+    EMAIL_PASSWORD = "yourpassword"
     TIME_INTERVAL = 10
 #creates a log variable to store the key presses
     def __init__(self):
