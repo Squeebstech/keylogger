@@ -89,25 +89,29 @@ print(f"Done! Saved {len(devices)} devices to usb_history.txt")
 - Registry visibility and the available fields vary between Windows systems.
 
 ## Difference between audit and log
+
 -audit reports information regarding hardware/usb inputs
 -log reports information regarding keyboard/typed inputs
 
 ## Keylogger
--the keylogger uses from pynput import keyboard 
--we listen for when the keyboard is pressed when it is pressed it will get the key and append it to log
--we use EMAIL_ADDRESS and EMAIL_PASSWORD to send data from one computer to anther
--we have a TIME_INTERVAL which determines the amount of time between each email sent
+
+- the keylogger uses from pynput import keyboard 
+- we listen for when the keyboard is pressed when it is pressed it will get the key and append it to log
+- we use EMAIL_ADDRESS and EMAIL_PASSWORD to send data from one computer to anther
+- we have a TIME_INTERVAL which determines the amount of time between each email sent
 
 ## Emailing information
--make sure you have an app password setup for your email, do not use your regular password as this will not work.
--for help making a app password for gmail you can use https://support.google.com/mail/answer/185833?hl=en
--for help making a app password for outlook you can use https://support.microsoft.com/en-us/accounts-billing/manage/how-to-get-and-use-app-passwords
+
+- make sure you have an app password setup for your email, do not use your regular password as this will not work.
+- for help making a app password for gmail you can use https://support.google.com/mail/answer/185833?hl=en
+- for help making a app password for outlook you can use https://support.microsoft.com/en-us/accounts-billing/manage/how-to-get-and-use-app-passwords
 
 ## Threading
--we opted to use threads so that we can have separate timers run without delaying the rest of the system
--the input, log report and audit report are all separate threads
--this also prevents the whole code from crashing given one part fails
+
+- we opted to use threads so that we can have separate timers run without delaying the rest of the system
+- the input, log report and audit report are all separate threads
+- this also prevents the whole code from crashing given one part fails
 
 ## Debug
--we have a few left over debug commands pay them no mind they will not run unless you uncomment them
+- we have a few left over debug commands pay them no mind they will not run unless you uncomment them
 
