@@ -1,0 +1,122 @@
+12 USB Devices Found
+
+device_instance_id: USB\VID_0000&PID_0002\5&822a8cd&0&3
+enumerator: USB
+vid: 0000
+pid: 0002
+interface_tag: 
+instance_id: 5&822a8cd&0&3
+serial_number: 5&822a8cd&0&3
+is_pseudo_serial: True
+friendly_name: N/A
+
+device_instance_id: USB\VID_0408&PID_546B\200901010001
+enumerator: USB
+vid: 0408
+pid: 546B
+interface_tag: 
+instance_id: 200901010001
+serial_number: 200901010001
+is_pseudo_serial: False
+friendly_name: N/A
+
+device_instance_id: USB\VID_0408&PID_546B&MI_00\6&54bb25b&1&0000
+enumerator: USB
+vid: 0408
+pid: 546B
+interface_tag: 00
+instance_id: 6&54bb25b&1&0000
+serial_number: 6&54bb25b&1&0000
+is_pseudo_serial: True
+friendly_name: HP 5MP Camera
+
+device_instance_id: USB\VID_0408&PID_546B&MI_02\6&54bb25b&1&0002
+enumerator: USB
+vid: 0408
+pid: 546B
+interface_tag: 02
+instance_id: 6&54bb25b&1&0002
+serial_number: 6&54bb25b&1&0002
+is_pseudo_serial: True
+friendly_name: HP IR Camera
+
+device_instance_id: USB\VID_0408&PID_546B&MI_04\6&54bb25b&1&0004
+enumerator: USB
+vid: 0408
+pid: 546B
+interface_tag: 04
+instance_id: 6&54bb25b&1&0004
+serial_number: 6&54bb25b&1&0004
+is_pseudo_serial: True
+friendly_name: N/A
+
+device_instance_id: USB\VID_0408&PID_546B&MI_05\6&54bb25b&1&0005
+enumerator: USB
+vid: 0408
+pid: 546B
+interface_tag: 05
+instance_id: 6&54bb25b&1&0005
+serial_number: 6&54bb25b&1&0005
+is_pseudo_serial: True
+friendly_name: Camera DFU Device
+
+device_instance_id: USB\VID_046D&PID_C52F\5&822a8cd&0&4
+enumerator: USB
+vid: 046D
+pid: C52F
+interface_tag: 
+instance_id: 5&822a8cd&0&4
+serial_number: 5&822a8cd&0&4
+is_pseudo_serial: True
+friendly_name: N/A
+
+device_instance_id: USB\VID_046D&PID_C52F&MI_00\6&15768aa7&2&0000
+enumerator: USB
+vid: 046D
+pid: C52F
+interface_tag: 00
+instance_id: 6&15768aa7&2&0000
+serial_number: 6&15768aa7&2&0000
+is_pseudo_serial: True
+friendly_name: N/A
+
+device_instance_id: USB\VID_046D&PID_C52F&MI_01\6&15768aa7&2&0001
+enumerator: USB
+vid: 046D
+pid: C52F
+interface_tag: 01
+instance_id: 6&15768aa7&2&0001
+serial_number: 6&15768aa7&2&0001
+is_pseudo_serial: True
+friendly_name: N/A
+
+device_instance_id: USB\VID_05AC&PID_12A8\00008140000D589C347B801C
+enumerator: USB
+vid: 05AC
+pid: 12A8
+interface_tag: 
+instance_id: 00008140000D589C347B801C
+serial_number: 00008140000D589C347B801C
+is_pseudo_serial: False
+friendly_name: @oem48.inf,%iPhone.AppleUSB.DeviceDesc%;Apple Mobile Device USB Composite Device
+
+device_instance_id: USB\VID_05AC&PID_12A8&MI_00\6&257653f&0&0000
+enumerator: USB
+vid: 05AC
+pid: 12A8
+interface_tag: 00
+instance_id: 6&257653f&0&0000
+serial_number: 6&257653f&0&0000
+is_pseudo_serial: True
+friendly_name: Apple iPhone
+
+device_instance_id: USB\VID_8087&PID_0033\5&822a8cd&0&6
+enumerator: USB
+vid: 8087
+pid: 0033
+interface_tag: 
+instance_id: 5&822a8cd&0&6
+serial_number: 5&822a8cd&0&6
+is_pseudo_serial: True
+friendly_name: N/A
+

